@@ -31,6 +31,7 @@ Jitsi: [https://meet.jit.si/](https://meet.jit.si/)
 
 Discord: [https://discord.com/](https://discord.com/) (procure noss servidor)
 
+
 ## Ferramentas que usaremos
 
 Links das ferramentas que usaremos para compartilhar informações entre as pessoas envolvidas no processo
@@ -47,6 +48,8 @@ Links das ferramentas que usaremos para compartilhar informações entre as pess
 
 ### Lives
 Com implicações sobre o Público (mídias, redes, espaços de conversação)
+
+Link para nossas lives [https://mitotes.com.br/live/](https://mitotes.com.br/live/)
 
 Link do servidor no Discord da PortoHub: [https://discord.gg/EV2Cxf7](https://discord.gg/EV2Cxf7)
 
