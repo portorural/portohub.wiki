@@ -18,10 +18,10 @@ Nextcloud: [https://nextcloud.org](https://nextcloud.org)
 Dspace: [https://duraspace.org/dspace/](https://duraspace.org/dspace/)
 
 LibraryBox: [https://librarybox.us/](https://librarybox.us/)
-
-PirateBox
-
-Wordpress
+PirateBox: [https://piratebox.cc](https://piratebox.cc)
+Wordpress: [https://wordpress.org](https://wordpress.org)
+USB Dead Drop: [https://en.wikipedia.org/wiki/USB_dead_drop](https://en.wikipedia.org/wiki/USB_dead_drop)
+Hotglue: [https://hotglue.org/](https://hotglue.org/)
 
 
 ## Ferramentas que usaremos
@@ -40,6 +40,7 @@ https://github.com/portorural/portohub
 
 ### Lives
 Com implicações sobre o Público (mídias, redes, espaços de conversação)
+Link do servidor no Discord da PortoHub: [https://discord.gg/EV2Cxf7](https://discord.gg/EV2Cxf7)
 
 ### Desenhos compartilhados de mídias dirigidas
 https://canva.com
