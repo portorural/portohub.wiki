@@ -18,9 +18,13 @@ Nextcloud: [https://nextcloud.org](https://nextcloud.org)
 Dspace: [https://duraspace.org/dspace/](https://duraspace.org/dspace/)
 
 LibraryBox: [https://librarybox.us/](https://librarybox.us/)
+
 PirateBox: [https://piratebox.cc](https://piratebox.cc)
+
 Wordpress: [https://wordpress.org](https://wordpress.org)
+
 USB Dead Drop: [https://en.wikipedia.org/wiki/USB_dead_drop](https://en.wikipedia.org/wiki/USB_dead_drop)
+
 Hotglue: [https://hotglue.org/](https://hotglue.org/)
 
 
