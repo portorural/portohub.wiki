@@ -44,6 +44,7 @@ https://github.com/portorural/portohub
 
 ### Lives
 Com implicações sobre o Público (mídias, redes, espaços de conversação)
+
 Link do servidor no Discord da PortoHub: [https://discord.gg/EV2Cxf7](https://discord.gg/EV2Cxf7)
 
 ### Desenhos compartilhados de mídias dirigidas
@@ -62,6 +63,9 @@ PortoHub
 
 # Contatos
 Carlos Diego - water@aguas.ml
+
 Edson Ribeiro - ribeiro115@gmail.com
+
 Humberto Vital - hubvital@gmail.com
+
 Vivianne Amaral - viviamaralsp@gmail.com
