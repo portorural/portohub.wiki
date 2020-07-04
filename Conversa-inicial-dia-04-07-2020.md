@@ -27,6 +27,7 @@ USB Dead Drop: [https://en.wikipedia.org/wiki/USB_dead_drop](https://en.wikipedi
 
 Hotglue: [https://hotglue.org/](https://hotglue.org/)
 
+Jitsi: https://meet.jit.si/
 
 ## Ferramentas que usaremos
 
