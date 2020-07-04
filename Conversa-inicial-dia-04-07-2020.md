@@ -59,4 +59,4 @@ PortoHub
 Carlos Diego - water@aguas.ml
 Edson Ribeiro - ribeiro115@gmail.com
 Humberto Vital - hubvital@gmail.com
-Vivianne Amaral - 
+Vivianne Amaral - viviamaralsp@gmail.com
