@@ -29,7 +29,7 @@ Hotglue: [https://hotglue.org/](https://hotglue.org/)
 
 Jitsi: [https://meet.jit.si/](https://meet.jit.si/)
 
-Discord: [https://discord.com/](https://discord.com/) (procure noss servidor)
+Discord: [https://discord.com/](https://discord.com/) (procure nosso servidor chamado portohub)
 
 
 ## Ferramentas que usaremos
