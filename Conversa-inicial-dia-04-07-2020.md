@@ -1,6 +1,8 @@
 # Conversa inicial dia 04/07/2020
-Link: https://cdiegosr.info/video
-Presentes: Edson Ribeiro, Vivianne Amaral, Humberto Vital e Carlos Diego
+
+**Link**: https://cdiegosr.info/video
+
+**Presentes**: Edson Ribeiro, Vivianne Amaral, Humberto Vital e Carlos Diego
 
 Devaneios, possibilidades e necessidades em tecnologias aplicadas a aprendizagem. Proporcionar experiências onde os alunos (pessoas) possam produzir sua própria comunicação.
 
@@ -8,29 +10,51 @@ Ecossistema de desinformação que desestrutura fontes de autoridade, desmoraliz
 
 
 ## Sugestões de softwares
-Nextcloud: https://nextcloud.org
-Dspace: https://duraspace.org/dspace/
-LibraryBox
+
+Nextcloud: [https://nextcloud.org](https://nextcloud.org)
+
+Dspace: [https://duraspace.org/dspace/](https://duraspace.org/dspace/)
+
+LibraryBox: [https://librarybox.us/](https://librarybox.us/)
+
 PirateBox
+
 Wordpress
 
 
 ## Ferramentas que usaremos
-Para criar textos compartilhados
+
+Links das ferramentas que usaremos para compartilhar informações entre as pessoas envolvidas no processo
+
+
+### Para criar textos compartilhados
 https://pad.aguas.ml 
 
-Fórum de perguntas e respostas, para documentar
+### Fórum de perguntas e respostas, para documentar
 https://mitotes.com.br/comunidades
 
-Para abrir pra comunidade global
+### Para abrir pra comunidade global
 https://github.com/portorural/portohub
 
-Lives com implicações sobre o Público (mídias, redes, espaços de conversação)
+### Lives
+Com implicações sobre o Público (mídias, redes, espaços de conversação)
+
+### Desenhos compartilhados de mídias dirigidas
+https://canva.com
+
+### Desenho de projetos
+Canvas Business Model adaptado para zero exclusão de idéias
+
+### Estratégias de Aprendizagem
+Enfoque por Projetos, OpenSpaces, Canvas na parede, Aprendizagem baseada em problemas, Análise de casos, Cocriação interativa, Emergência de idéais, Escuta ativa, Aprendizagem cooperativa, Aprender servindo a comunidade
 
 
-## Sugestões de nomes para o projeto
+# Sugestões de nomes para o projeto
 PortoHub
 
 
-## Contatos
-Humberto hubvital@gmail.com
+# Contatos
+Humberto Vital - hubvital@gmail.com
+Vivianne Amaral - 
+Carlos Diego - water@aguas.ml
+Edson Ribeiro - ribeiro115@gmail.com
