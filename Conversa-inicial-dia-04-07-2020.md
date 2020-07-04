@@ -6,7 +6,7 @@
 
 Devaneios, possibilidades e necessidades em tecnologias aplicadas a aprendizagem. Proporcionar experiências onde os alunos (pessoas) possam produzir sua própria comunicação.
 
-Vivemos em um ecossistema de desinformação que desestrutura fontes de autoridade, desmoralizando uma idéia do fato e das versões.
+Vivemos em um ecossistema de desinformação que desestrutura fontes de autoridade, desmoralizando uma idéia do fato e das versões. Podemos produzir novas tecnologias, conhecimentos, economias e vivências.
 
 ## Pergunta
 Como construir comunidades democráticas, solidárias e criativas em tempos de captura tecnológica?
