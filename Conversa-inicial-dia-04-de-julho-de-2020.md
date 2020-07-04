@@ -27,7 +27,9 @@ USB Dead Drop: [https://en.wikipedia.org/wiki/USB_dead_drop](https://en.wikipedi
 
 Hotglue: [https://hotglue.org/](https://hotglue.org/)
 
-Jitsi: https://meet.jit.si/
+Jitsi: [https://meet.jit.si/](https://meet.jit.si/)
+
+Discord: [https://discord.com/](https://discord.com/) (procure noss servidor)
 
 ## Ferramentas que usaremos
 
@@ -35,13 +37,13 @@ Links das ferramentas que usaremos para compartilhar informações entre as pess
 
 
 ### Para criar textos compartilhados
-https://pad.aguas.ml 
+[https://pad.aguas.ml](https://pad.aguas.ml) 
 
 ### Fórum de perguntas e respostas, para documentar
-https://mitotes.com.br/comunidades
+[https://mitotes.com.br/comunidades](https://mitotes.com.br/comunidades)
 
 ### Para abrir pra comunidade global
-https://github.com/portorural/portohub
+[https://github.com/portorural/portohub](https://github.com/portorural/portohub)
 
 ### Lives
 Com implicações sobre o Público (mídias, redes, espaços de conversação)
@@ -49,7 +51,7 @@ Com implicações sobre o Público (mídias, redes, espaços de conversação)
 Link do servidor no Discord da PortoHub: [https://discord.gg/EV2Cxf7](https://discord.gg/EV2Cxf7)
 
 ### Desenhos compartilhados de mídias dirigidas
-https://canva.com
+[https://canva.com](https://canva.com)
 
 ### Desenho de projetos
 Canvas Business Model adaptado para zero exclusão de idéias
